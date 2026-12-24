@@ -5,6 +5,7 @@ A computer vision project that combines YOLOv8 object detection and MobileNetV2 
 The project demonstrates an end-to-end computer vision pipeline covering dataset preparation, model training, inference, visualization, and a simple web-based interface.
 
 ✨ Features
+
 🚗 Detect vehicles in traffic-scene images
 👤 Detect and count people
 🎨 Classify the color of detected vehicles
