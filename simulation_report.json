@@ -1,0 +1,14 @@
+{
+  "car_count": 4,
+  "person_count": 2,
+  "color_breakdown": {
+    "blue": 2,
+    "silver": 1,
+    "red": 1
+  },
+  "detector_mode_used": "sim_fallback",
+  "color_mode_used": "hsv",
+  "signal_phase": "VEHICLE_GREEN (35s)",
+  "blue_car_alert": true,
+  "blue_car_count": 2
+}
