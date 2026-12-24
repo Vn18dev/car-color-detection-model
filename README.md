@@ -7,6 +7,7 @@ The project demonstrates an end-to-end computer vision pipeline covering dataset
 ✨ Features
 
 •	🚗 Detect vehicles in traffic-scene images
+
 •	👤 Detect and count people
 •	🎨 Classify the color of detected vehicles
 •	🔴 Draw a red bounding box around blue vehicles
