@@ -1,4 +1,4 @@
-# Car Color Detection & Person Counter
+# Car Color Detection & Person Counter 🚗
 A computer vision project that combines **YOLOv8 object detection** and **MobileNetV2 transfer learning** to detect vehicles and people, classify detected vehicle colors, count objects, and visualize the results through an interactive **Gradio** interface.
 
 The project demonstrates an end-to-end computer vision pipeline covering dataset preparation, model training, inference, visualization, and a simple web-based interface.
